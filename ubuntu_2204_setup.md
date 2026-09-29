@@ -121,9 +121,14 @@ echo "# Create a draw alias to allow you to annotate screenshots - Created on $(
 echo 'alias draw="gnome-extensions enable draw-on-your-screen3@daveprowse.github.io"' >> ~/.bash_aliases
 ```
 
+## Interim update
+```
+# By now there has been lots of updates. So we should flush our update cache and see if anything can be updated
+sudo apt-get update && sudo apt-get upgrade -y
+```
+
 ## Dev APT packages
 ```
-sudo apt-get update && sudo apt-get upgrade -y
 sudo apt-get install --no-install-recommends gnome-panel gnome-tweaks -y
 sudo apt-get install apt-transport-https ca-certificates software-properties-common build-essential libappindicator3.1 shared-mime-info libfuse2 -y
 sudo apt-get install curl dkms gcc jq make ncdu perl wget gdebi bzip2 tar -y
@@ -142,7 +147,7 @@ xdg-mime default google-chrome.desktop x-scheme-handler/https
 
 ## Ruby Dev APT packages
 ```
-# Most of these are needed to install the curb gem
+# Most of these are needed to install the `curb` gem
 sudo apt-get install libpq-dev libmagic-dev libcurl3-gnutls libgmp3-dev libcurl4 libcurl4-openssl-dev -y
 ```
 
@@ -207,7 +212,7 @@ rvm install ruby-4.0.6
 $ sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
 ```
 
-## Cleanup
+## Cleanup and finish setup
 ```
 sudo apt-get clean
 sudo rm -rf /var/lib/apt/lists/*
