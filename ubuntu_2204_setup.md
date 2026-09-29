@@ -176,14 +176,6 @@ sudo apt-get update
 nvm install 24 && nvm install 22 && nvm install 20
 ```
 
-## Keybase
-```
-curl --remote-name https://prerelease.keybase.io/keybase_amd64.deb
-sudo apt-get install -y ./keybase_amd64.deb
-run_keybase
-rm ./keybase_amd64.deb
-```
-
 ## Ruby
 ```
 # Do this last because it seems to overwrite some of the other settings
