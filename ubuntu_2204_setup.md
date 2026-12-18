@@ -1,15 +1,15 @@
-# Install ubuntu 22.04
+[# Install ubuntu 22.04
 
 This is the 4th!!! Full installation instructions I did for the new laptop for my job as
 Lead QA Engineer Lead at Dexters in December 2024.
 
 It has been maintained and updated since then, and will continue to be maintained and updated until I move to
-the 26.06 version of Ubuntu in the future.
+the 28.06 version of Ubuntu in the future.
 
 ## UPDATE - SEPTEMBER 2026
 > Keybase install has now been removed from this. Leaving the purge commands still in place whilst needed
 > 
-> Future iterations (As/when I migrate to 26.06), will remove this completely
+> Future iterations (As/when I migrate to 28.06), will remove this completely
 
 ## ISSUE - FEBRUARY 2026
 > The linux kernel version: `linux-image-6.8.0-94-generic` seems to not work on my specific laptop
