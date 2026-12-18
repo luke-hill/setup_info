@@ -133,6 +133,8 @@ sudo apt-get install --no-install-recommends gnome-panel gnome-tweaks -y
 sudo apt-get install apt-transport-https ca-certificates software-properties-common build-essential libappindicator3.1 shared-mime-info libfuse2 -y
 sudo apt-get install curl dkms gcc jq make ncdu perl wget gdebi bzip2 tar -y
 sudo apt-get install libreoffice python3-pip openjdk-21-jdk net-tools traceroute mtpaint hardinfo -y
+# And to enable AI to read clipboard images, we need to install xclip
+sudo apt-get install xclip -y
 ```
 
 ## Chrome Mime fixes
